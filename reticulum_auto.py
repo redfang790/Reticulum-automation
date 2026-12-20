@@ -11,6 +11,7 @@ run("rnsd & sleep 2 && kill $!")
 
 # 3. Write your preferred config
 config = """\
+discovery_scope = global
 [interfaces]
   [[RNode LoRa]]
   type = RNodeInterface
@@ -23,7 +24,6 @@ config = """\
   codingrate = 5
   mode = gateway
   interface_mode = 2 
-
 [interfaces]
 [[TCP Server Interface]]
 type = TCPServerInterface
